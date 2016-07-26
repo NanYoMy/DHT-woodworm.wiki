@@ -1,0 +1,1 @@
+2016-07-26 15:11:13,977 - std - ERROR - Too many attempts to bootstrap, seems boot node router.bittorrent.com:6881 is down. Givin up
